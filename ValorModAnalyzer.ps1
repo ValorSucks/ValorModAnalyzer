@@ -661,7 +661,7 @@ $suspiciousPatterns = @(
     "Freecam", "PackSpoof", "Antiknockback", "scrim", "catlean", "Argon",
     "Discord", "AuthBypass", "Asteria", "Prestige", "AutoEat", "AutoMine",
     "MaceSwap", "DoubleAnchor", "AutoTPA", "BaseFinder", "Xenon", "gypsy",
-    "Grim", "grim",
+    "GRIM", "Grim", "grim",
     "org.chainlibs.module.impl.modules.Crystal.Y",
     "org.chainlibs.module.impl.modules.Crystal.bF",
     "org.chainlibs.module.impl.modules.Crystal.bM",
